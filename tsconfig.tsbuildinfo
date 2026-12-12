@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/ChannelCard.tsx","./src/components/ChannelGrid.tsx","./src/components/Sidebar.tsx","./src/components/Watch.tsx","./src/lib/catalog.ts","./src/lib/playback.ts","./src/lib/storage.ts"],"version":"5.9.3"}
